@@ -1,0 +1,184 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background: #fdf6f0;
+    color: #111827;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 60px;
+    background: #fdf6f0;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-icon { font-size: 24px; }
+.brand-name { font-size: 18px; font-weight: 700; }
+
+.nav-right { display: flex; align-items: center; gap: 12px; }
+
+.btn-admin {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+}
+
+.btn-mulai {
+    background: #111827;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.btn-mulai:hover { background: #374151; }
+
+/* Hero */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 60px 60px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: #fff7ed;
+    color: #F97316;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.hero-left h1 {
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.highlight { color: #F97316; }
+
+.hero-left p {
+    font-size: 15px;
+    color: #6b7280;
+    line-height: 1.7;
+    margin-bottom: 32px;
+}
+
+.btn-hero {
+    background: #111827;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.btn-hero:hover { background: #374151; }
+
+.hero-img-wrapper {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 380px;
+}
+
+.hero-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.hero-badge-float {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    padding: 10px 16px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.badge-dot { color: #22c55e; font-size: 10px; }
+.badge-label { font-size: 10px; color: #6b7280; }
+.badge-value { font-size: 13px; font-weight: 700; }
+
+/* Fitur */
+.fitur {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.fitur-card {
+    background: white;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.fitur-icon { font-size: 28px; margin-bottom: 14px; }
+.fitur-title { font-size: 16px; font-weight: 700; margin-bottom: 10px; }
+.fitur-desc { font-size: 13px; color: #6b7280; line-height: 1.6; }
+
+/* Tim */
+.tim {
+    padding: 40px 60px 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.tim-card {
+    background: white;
+    border-radius: 16px;
+    padding: 28px 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    min-width: 400px;
+}
+
+.tim-title {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #F97316;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.tim-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 14px;
+}
+
+.tim-nim { color: #9ca3af; font-size: 13px; }
